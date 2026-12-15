@@ -1,5 +1,5 @@
 {
-  "dependencies": {
-    "raylib": "^0.14.0"
-  }
+	"dependencies": {
+		"raylib": "^0.14.0"
+	}
 }
