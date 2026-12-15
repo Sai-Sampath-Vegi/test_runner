@@ -1,7 +1,7 @@
 const filterTestData = (event) => {
   const { type, data } = event;
 
-  const name = data.name;
+  const testName = data.name;
   const suiteName = data.classname || '';
 
   const line = data.line;
@@ -9,7 +9,7 @@ const filterTestData = (event) => {
   const file = data.file;
   const fileInfo = { line, column, file };
 
-  return { type, name, suiteName, fileInfo };
+  return { type, testName, suiteName, fileInfo };
 };
 
 const filterTestSummary = (event) => {
